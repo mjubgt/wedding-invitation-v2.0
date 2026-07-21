@@ -1,0 +1,53 @@
+{
+  "name": "Wedding v2.0",
+  "short_name": "Wedding",
+  "version": "0.5.0",
+  "stage": "v0.5.0 Release",
+  "language": "zh-TW",
+  "theme_color": "#f7f1e8",
+  "background_color": "#eee3d5",
+  "display": "standalone",
+  "start_url": "./index.html",
+  "pages": 6,
+  "imageLoading": {
+    "critical": [
+      "page1-cover"
+    ],
+    "fallback": true,
+    "nativeLazyFromPage": 2,
+    "preloadStrategy": "adjacent-on-idle",
+    "preloadDistance": 1,
+    "respectSaveData": true,
+    "disabledEffectiveTypes": ["slow-2g", "2g"],
+    "sourceStrategy": "deferred-data-src",
+    "retainLoadedImages": true
+  },
+  "schemaVersion": "1.0.0",
+  "metadataVersion": "1.0.0",
+  "pageContainerSystem": {
+    "layers": [
+      "background",
+      "interactive",
+      "animation"
+    ],
+    "isolated": true
+  },
+  "navigation": {
+    "hashRoutes": true,
+    "browserHistory": true,
+    "clickableIndicators": true,
+    "accessibleAnnouncements": true
+  },
+  "interaction": {
+    "feedback": "live-toast",
+    "rsvpStorage": "sqlite-with-local-offline-fallback",
+    "shareFallback": "clipboard",
+    "licensedAudio": true
+  },
+  "animation": {
+    "directionalPageEntry": true,
+    "decorativeParticles": true,
+    "reducedMotion": true,
+    "artworkTransform": false
+  }
+}

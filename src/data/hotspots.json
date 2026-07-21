@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "stage": "3.2.5",
+  "coordinateSystem": "percentage",
+  "sourceCanvas": {
+    "width": 2160,
+    "height": 3840
+  },
+  "safeArea": {
+    "top": 220,
+    "right": 180,
+    "bottom": 220,
+    "left": 180
+  },
+  "status": "enabled",
+  "pages": {
+    "cover": [],
+    "information": [],
+    "venue": [
+      {
+        "id": "venue-map",
+        "action": "open-map",
+        "label": "開啟地圖導航",
+        "x": 29,
+        "y": 38.7,
+        "width": 42,
+        "height": 6.4,
+        "appearance": "artwork"
+      }
+    ],
+    "rsvp": [
+      {
+        "id": "rsvp-attending",
+        "action": "open-rsvp",
+        "value": "yes",
+        "label": "我會出席",
+        "x": 25,
+        "y": 42.8,
+        "width": 50,
+        "height": 6.5,
+        "appearance": "artwork"
+      },
+      {
+        "id": "rsvp-declined",
+        "action": "open-rsvp",
+        "value": "no",
+        "label": "無法出席，獻上祝福",
+        "x": 25,
+        "y": 51.1,
+        "width": 50,
+        "height": 6.5,
+        "appearance": "artwork"
+      }
+    ],
+    "gallery": [],
+    "ending": [
+      {
+        "id": "music-control",
+        "action": "toggle-music",
+        "label": "播放音樂",
+        "x": 24,
+        "y": 82,
+        "width": 24,
+        "height": 5.5,
+        "appearance": "control"
+      },
+      {
+        "id": "share-invitation",
+        "action": "share",
+        "label": "分享喜帖",
+        "x": 52,
+        "y": 82,
+        "width": 24,
+        "height": 5.5,
+        "appearance": "control"
+      }
+    ]
+  },
+  "note": "Coordinates are percentages of the uncropped artwork canvas and scale with the interactive layer."
+}

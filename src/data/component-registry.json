@@ -1,0 +1,181 @@
+{
+  "components": [
+    {
+      "id": "responsive-invitation-container",
+      "stage": "3.2.1",
+      "type": "layout",
+      "enabled": true,
+      "breakpoints": [
+        "mobile",
+        "tablet",
+        "desktop"
+      ]
+    },
+    {
+      "id": "page-container-system",
+      "stage": "3.2.3",
+      "type": "layout",
+      "enabled": true,
+      "layers": [
+        "background",
+        "interactive",
+        "animation"
+      ],
+      "pageCount": 6
+    },
+    {
+      "id": "page-navigation",
+      "type": "navigation",
+      "enabled": true,
+      "temporary": false,
+      "stage": "3.2.8",
+      "hashRoutes": true,
+      "browserHistory": true
+    },
+    {
+      "id": "hotspot-coordinate-system",
+      "stage": "3.2.5",
+      "type": "interaction",
+      "enabled": true,
+      "coordinateSystem": "percentage",
+      "hotspotCount": 5
+    },
+    {
+      "id": "adaptive-image-preloader",
+      "stage": "3.2.6",
+      "type": "performance",
+      "enabled": true,
+      "strategy": "adjacent-on-idle",
+      "respectSaveData": true
+    },
+    {
+      "id": "deferred-image-source-loader",
+      "stage": "3.2.7",
+      "type": "performance",
+      "enabled": true,
+      "strategy": "data-src-on-activation",
+      "retainLoadedImages": true
+    },
+    {
+      "id": "interaction-feedback",
+      "stage": "3.3",
+      "type": "status",
+      "enabled": true,
+      "ariaLive": "polite"
+    },
+    {
+      "id": "rsvp-api",
+      "stage": "post-3.4",
+      "type": "backend",
+      "enabled": true,
+      "database": "sqlite",
+      "offlineFallback": true
+    },
+    {
+      "id": "rsvp-administration",
+      "stage": "post-3.4",
+      "type": "administration",
+      "enabled": true,
+      "authentication": "bearer-token",
+      "csvExport": true
+    },
+    {
+      "id": "privacy-security",
+      "stage": "post-3.4",
+      "type": "security",
+      "enabled": true,
+      "consent": true,
+      "retention": true
+    },
+    {
+      "id": "licensed-wedding-music",
+      "stage": "post-3.4",
+      "type": "audio",
+      "enabled": true,
+      "license": "public-domain",
+      "integrity": "sha256"
+    },
+    {
+      "id": "performance-accessibility-audit",
+      "stage": "post-3.4",
+      "type": "quality",
+      "enabled": true,
+      "performanceBudget": true,
+      "keyboardAudit": true,
+      "targetSizeAudit": true
+    },
+    {
+      "id": "final-visual-polish",
+      "stage": "post-3.4",
+      "type": "quality",
+      "enabled": true,
+      "viewports": ["mobile", "tablet", "desktop", "short-landscape"],
+      "navigationBounds": true
+    },
+    {
+      "id": "free-google-sheets-rsvp",
+      "stage": "post-3.4",
+      "type": "integration",
+      "enabled": true,
+      "status": "active",
+      "qualityGate": "github-actions",
+      "runtime": "google-apps-script",
+      "persistentStorage": "google-sheets"
+    },
+    {
+      "id": "animation-controller",
+      "stage": "3.4",
+      "type": "animation",
+      "enabled": true,
+      "reducedMotion": true,
+      "activePageOnly": true
+    },
+    {
+      "id": "cover",
+      "page": 1,
+      "type": "page",
+      "enabled": true
+    },
+    {
+      "id": "venue-map",
+      "page": 3,
+      "type": "button",
+      "enabled": true,
+      "stage": "3.2.4"
+    },
+    {
+      "id": "rsvp",
+      "page": 4,
+      "type": "dialog",
+      "enabled": true,
+      "stage": "3.2.4",
+      "storage": "local"
+    },
+    {
+      "id": "gallery",
+      "page": 5,
+      "type": "page",
+      "enabled": true
+    },
+    {
+      "id": "music",
+      "page": 6,
+      "type": "control",
+      "enabled": true,
+      "stage": "3.2.4",
+      "optionalAsset": false,
+      "licensedAsset": true
+    },
+    {
+      "id": "share",
+      "page": 6,
+      "type": "control",
+      "enabled": true,
+      "stage": "3.2.4",
+      "fallback": "clipboard"
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "stage": "3.4",
+  "metadataVersion": "1.0.0"
+}

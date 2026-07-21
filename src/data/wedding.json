@@ -1,0 +1,21 @@
+{
+  "project": "Wedding v2.0",
+  "couple": {
+    "groom": "晨嘉",
+    "bride": "姿伶"
+  },
+  "date": "2026-10-25",
+  "time": {
+    "seating": "11:30",
+    "banquet": "12:00"
+  },
+  "venue": {
+    "name": "芙洛麗大飯店",
+    "floor": "五樓 宴會廳",
+    "address": "新竹市東區民族路 69 號"
+  },
+  "rsvpDeadline": "2026-09-30",
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-07-21",
+  "stage": "3.4"
+}

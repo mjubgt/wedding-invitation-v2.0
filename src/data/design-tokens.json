@@ -1,0 +1,54 @@
+{
+  "color": {
+    "paper": "#f7f1e8",
+    "paperDeep": "#eee3d5",
+    "ink": "#514a43",
+    "blush": "#d8b7b5",
+    "blue": "#b7c8d7",
+    "tea": "#cbb59c"
+  },
+  "font": {
+    "serif": [
+      "Noto Serif TC",
+      "Source Han Serif TC",
+      "serif"
+    ],
+    "sans": [
+      "Noto Sans TC",
+      "Source Han Sans TC",
+      "sans-serif"
+    ]
+  },
+  "radius": {
+    "tablet": 24,
+    "desktop": 28
+  },
+  "breakpoint": {
+    "tablet": 768,
+    "desktop": 1200
+  },
+  "container": {
+    "mobileMax": 480,
+    "tabletMax": 500,
+    "desktopMax": 600,
+    "aspectRatio": "9/16"
+  },
+  "safeArea": {
+    "sourceCanvas": {
+      "width": 2160,
+      "height": 3840
+    },
+    "top": 220,
+    "bottom": 220,
+    "left": 180,
+    "right": 180
+  },
+  "schemaVersion": "1.0.0",
+  "layers": {
+    "background": 1,
+    "interactive": 10,
+    "animation": 20,
+    "navigation": 30
+  },
+  "stage": "3.2.3"
+}

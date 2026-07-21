@@ -1,0 +1,14 @@
+:root{
+ --color-paper:#f7f1e8;--color-paper-deep:#eee3d5;--color-ink:#514a43;
+ --color-panel:rgba(255,253,249,.9);--color-border:rgba(81,74,67,.2);
+ --font-serif:"Noto Serif TC","Source Han Serif TC",serif;
+ --font-sans:"Noto Sans TC","Source Han Sans TC",sans-serif;
+ --radius-tablet:24px;--radius-desktop:28px;
+ --shadow-tablet:0 18px 55px rgba(79,61,48,.16);
+ --shadow-desktop:0 28px 90px rgba(65,48,37,.24);
+ --container-mobile-max:480px;--container-tablet-max:500px;--container-desktop-max:600px;
+ --safe-left:max(18px,env(safe-area-inset-left));--safe-right:max(18px,env(safe-area-inset-right));--safe-bottom:max(18px,env(safe-area-inset-bottom));
+ --transition:280ms cubic-bezier(.2,.7,.2,1)
+}
+
+:root{--layer-background:1;--layer-interactive:10;--layer-animation:20;--layer-navigation:30}

@@ -1,0 +1,79 @@
+{
+  "pages": [
+    {
+      "id": 1,
+      "slug": "cover",
+      "previous": null,
+      "next": 2,
+      "containerId": "page-cover",
+      "layers": [
+        "background",
+        "interactive",
+        "animation"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "information",
+      "previous": 1,
+      "next": 3,
+      "containerId": "page-information",
+      "layers": [
+        "background",
+        "interactive",
+        "animation"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "venue",
+      "previous": 2,
+      "next": 4,
+      "containerId": "page-venue",
+      "layers": [
+        "background",
+        "interactive",
+        "animation"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "rsvp",
+      "previous": 3,
+      "next": 5,
+      "containerId": "page-rsvp",
+      "layers": [
+        "background",
+        "interactive",
+        "animation"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "gallery",
+      "previous": 4,
+      "next": 6,
+      "containerId": "page-gallery",
+      "layers": [
+        "background",
+        "interactive",
+        "animation"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "ending",
+      "previous": 5,
+      "next": null,
+      "containerId": "page-ending",
+      "layers": [
+        "background",
+        "interactive",
+        "animation"
+      ]
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "stage": "3.2.8",
+  "metadataVersion": "1.0.0"
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0.0",
+  "stage": "3.4",
+  "features": {
+    "navigation": true,
+    "swipe": true,
+    "keyboardNavigation": true,
+    "hashNavigation": true,
+    "browserHistory": true,
+    "imageLoader": true,
+    "adaptivePreload": true,
+    "deferredImageSources": true,
+    "interactiveLayer": true,
+    "hotspots": true,
+    "music": true,
+    "licensedMusic": true,
+    "share": true,
+    "rsvp": true,
+    "rsvpBackend": true,
+    "rsvpOfflineSync": true,
+    "rsvpAdministration": true,
+    "rsvpCsvExport": true,
+    "privacyConsent": true,
+    "securityHeaders": true,
+    "retentionEnforcement": true,
+    "performanceAudit": true,
+    "accessibilityAudit": true,
+    "finalVisualPolish": true,
+    "ciQualityGate": true,
+    "googleSheetsRsvp": true,
+    "releaseAcceptance": true,
+    "releasePublished": true,
+    "interactionFeedback": true,
+    "animations": true
+  },
+  "accessibility": {
+    "reducedMotion": true,
+    "ariaLabels": true,
+    "forcedColors": true,
+    "minimumTargetSize": 24
+  },
+  "integrations": {
+    "googleAppsScriptRsvpUrl": "https://script.google.com/macros/s/AKfycbxyKFmWDLONhuFFV1hLCm09FYQoXvuULkhaVX5OxocbQEXtd2TJ7Sa0C11yGshEDk_5Uw/exec"
+  },
+  "development": {
+    "debugLayers": false,
+    "metadataValidation": true
+  }
+}

@@ -1,0 +1,9 @@
+.page-enter-forward{animation:page-enter-forward 460ms cubic-bezier(.2,.72,.22,1) both}
+.page-enter-backward{animation:page-enter-backward 460ms cubic-bezier(.2,.72,.22,1) both}
+.flower-particle{position:absolute;left:var(--particle-x);top:-4%;width:var(--particle-size);height:var(--particle-size);border-radius:70% 30% 65% 35%;background:rgba(216,183,181,.42);box-shadow:calc(var(--particle-size)*.45) calc(var(--particle-size)*.18) 0 rgba(183,200,215,.32);opacity:0;transform:rotate(20deg);will-change:transform,opacity}
+.page.is-animated .flower-particle{animation:flower-drift var(--particle-duration) linear var(--particle-delay) infinite}
+@keyframes page-enter-forward{from{opacity:0;transform:translateX(1.8%)}to{opacity:1;transform:translateX(0)}}
+@keyframes page-enter-backward{from{opacity:0;transform:translateX(-1.8%)}to{opacity:1;transform:translateX(0)}}
+@keyframes flower-drift{0%{opacity:0;transform:translate3d(0,-4vh,0) rotate(0)}12%{opacity:.58}82%{opacity:.35}100%{opacity:0;transform:translate3d(var(--particle-drift),110vh,0) rotate(260deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}.flower-particle{display:none}}
+.reduce-motion .flower-particle{display:none}

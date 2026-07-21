@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "stage": "3.4",
+  "enabled": true,
+  "respectReducedMotion": true,
+  "layers": {
+    "target": "page__animation",
+    "pointerEvents": "none"
+  },
+  "animations": {
+    "pageEnter": {
+      "type": "fade",
+      "durationMs": 460,
+      "enabled": true
+    },
+    "floatingFlowers": {
+      "type": "decorative",
+      "enabled": true,
+      "particleCount": 5,
+      "activePageOnly": true
+    },
+    "kenBurns": {
+      "type": "image",
+      "enabled": false,
+      "disabledReason": "Preserve uncropped artwork"
+    },
+    "parallax": {
+      "type": "decorative",
+      "enabled": false,
+      "disabledReason": "Avoid motion and hotspot misalignment"
+    }
+  }
+}

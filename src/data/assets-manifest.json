@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0.0",
+  "stage": "3.2.7",
+  "images": [
+    {
+      "id": "page1-cover",
+      "role": "cover",
+      "path": "assets/images/page1-cover.jpg",
+      "width": 864,
+      "height": 1536,
+      "aspectRatio": "864:1536",
+      "loading": "eager",
+      "fetchPriority": "high",
+      "bytes": 486704,
+      "sha256": "db04df172ef2f823d73c7931df552089fd6ad08bea64b1a0b76c18b214040b9b"
+    },
+    {
+      "id": "page2-information",
+      "role": "information",
+      "path": "assets/images/page2-information.jpg",
+      "width": 864,
+      "height": 1536,
+      "aspectRatio": "864:1536",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "bytes": 389555,
+      "sha256": "dea16858ab73141f471ecf83e267a5f8ae5b7447380c99efcc6550b03ba5b011"
+    },
+    {
+      "id": "page3-venue",
+      "role": "venue",
+      "path": "assets/images/page3-venue.jpg",
+      "width": 864,
+      "height": 1536,
+      "aspectRatio": "864:1536",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "bytes": 353224,
+      "sha256": "65409852c7a430009ebdf11bd214c763beaa0b038c1b4a162670e2064e48c956"
+    },
+    {
+      "id": "page4-rsvp",
+      "role": "rsvp",
+      "path": "assets/images/page4-rsvp.jpg",
+      "width": 864,
+      "height": 1536,
+      "aspectRatio": "864:1536",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "bytes": 355171,
+      "sha256": "d13934fb7308cbfa0d8424437f482337c05321f821a84f9fb6ee54266a7a0774"
+    },
+    {
+      "id": "page5-gallery",
+      "role": "gallery",
+      "path": "assets/images/page5-gallery.jpg",
+      "width": 1086,
+      "height": 1448,
+      "aspectRatio": "1086:1448",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "bytes": 996353,
+      "sha256": "05eaacdcabbfbf8d7b779154b300e806e9bc7a86604f85b6cf768d20625cc5ed"
+    },
+    {
+      "id": "page6-ending",
+      "role": "ending",
+      "path": "assets/images/page6-ending.jpg",
+      "width": 864,
+      "height": 1536,
+      "aspectRatio": "864:1536",
+      "loading": "lazy",
+      "fetchPriority": "auto",
+      "bytes": 389068,
+      "sha256": "31f391ba243efe2edd643c65a19cb75e3ba0a2d98e848cf73de707251476260d"
+    }
+  ],
+  "music": [
+    {
+      "id": "wedding-recessional",
+      "title": "Gloria Patri and Wedding Recessional from The Saracen",
+      "composer": "César Cui (1835–1918)",
+      "performer": "Mllefifi",
+      "path": "assets/music/wedding-recessional.ogg",
+      "mimeType": "audio/ogg",
+      "durationSeconds": 204.42,
+      "bytes": 3298785,
+      "sha256": "c87c286c002b86da5bc4bd6fcc0d82079dfe4972a7f4d1737bf4ab9d91df8007",
+      "license": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CuiSarWedding.ogg"
+    }
+  ],
+  "icons": [],
+  "fonts": [],
+  "metadataVersion": "1.0.0"
+}

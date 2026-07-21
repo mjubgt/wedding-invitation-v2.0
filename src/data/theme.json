@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "stage": "3.2.3",
+  "id": "korean-luxury-babys-breath",
+  "name": "Korean Luxury Baby’s Breath",
+  "style": "Premium Korean Stationery",
+  "paper": "Warm Ivory Cotton Paper",
+  "florals": [
+    "white gypsophila",
+    "blush pink gypsophila",
+    "powder blue gypsophila"
+  ],
+  "palette": {
+    "paper": "#f7f1e8",
+    "ink": "#514a43",
+    "blush": "#d8b7b5",
+    "blue": "#b7c8d7",
+    "tea": "#cbb59c"
+  },
+  "artworkPolicy": {
+    "singleSource": true,
+    "aspectRatio": "9:16",
+    "objectFit": "contain",
+    "crop": false,
+    "distort": false
+  }
+}

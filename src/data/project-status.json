@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Wedding v2.0",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "metadataVersion": "1.0.0",
-  "currentStage": "Invitation Entry Controls",
+  "currentStage": "Canonical Sharing and Music Update",
   "status": "complete",
   "updatedAt": "2026-07-22",
   "completed": [
@@ -31,6 +31,7 @@
     "Release Acceptance",
     "v0.5.0 Release",
     "Invitation Entry Controls",
+    "Canonical Sharing and Music Update",
     "Metadata v1.0"
   ],
   "next": null,

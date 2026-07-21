@@ -77,18 +77,19 @@
   ],
   "music": [
     {
-      "id": "wedding-recessional",
-      "title": "Gloria Patri and Wedding Recessional from The Saracen",
-      "composer": "César Cui (1835–1918)",
-      "performer": "Mllefifi",
-      "path": "assets/music/wedding-recessional.ogg",
-      "mimeType": "audio/ogg",
-      "durationSeconds": 204.42,
-      "bytes": 3298785,
-      "sha256": "c87c286c002b86da5bc4bd6fcc0d82079dfe4972a7f4d1737bf4ab9d91df8007",
-      "license": "Public Domain",
-      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CuiSarWedding.ogg"
+      "id": "tunetank-acoustic-guitar-349949",
+      "title": "Instrumental Acoustic Guitar Music",
+      "composer": "TuneTank contributor",
+      "performer": "TuneTank contributor",
+      "path": "assets/music/instrumental-acoustic-guitar-music-349949.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 4905984,
+      "sha256": "678755083636a4c1f6d925e2b15c4b5849000919c7ad836047cd42b66e8a2cc7",
+      "license": "TuneTank Personal License",
+      "licenseUrl": "https://tunetank.com/legal/license/",
+      "sourceUrl": "https://tunetank.com/",
+      "sourceTrackId": "349949",
+      "suppliedByOwner": true
     }
   ],
   "icons": [],

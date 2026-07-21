@@ -38,7 +38,7 @@
       "type": "interaction",
       "enabled": true,
       "coordinateSystem": "percentage",
-      "hotspotCount": 5
+      "hotspotCount": 6
     },
     {
       "id": "adaptive-image-preloader",
@@ -92,7 +92,7 @@
       "stage": "post-3.4",
       "type": "audio",
       "enabled": true,
-      "license": "public-domain",
+      "license": "tunetank-personal",
       "integrity": "sha256"
     },
     {

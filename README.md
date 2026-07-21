@@ -4,4 +4,4 @@ Public static release of the wedding invitation.
 
 - Hosting: GitHub Pages
 - RSVP: Google Apps Script and Google Sheets
-- Release: v0.5.0
+- Release: v0.5.1

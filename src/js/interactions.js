@@ -39,9 +39,13 @@ export function initializeInteractions(metadata) {
     item?.button.addEventListener("click",()=>rsvp.open(item.definition.value));
   });
 
+  controls.get("open-invitation")?.button.addEventListener("click",()=>document.querySelector("#nextPage")?.click());
+
   const music=controls.get("music-control")?.button;
   const share=controls.get("share-invitation")?.button;
   const musicAsset=metadata?.["assets-manifest"]?.music?.[0];
   if(music){music.querySelector("span:first-child").textContent="♫";initializeAudio({button:music,source:musicAsset?.path,notify});}
+  const open=controls.get("open-invitation")?.button;
+  if(open) open.querySelector("span:first-child").textContent="♡";
   if(share){share.querySelector("span:first-child").textContent="↗";initializeShare({button:share,title:`${wedding.couple.groom} × ${wedding.couple.bride} 婚禮喜帖`,notify});}
 }

@@ -14,7 +14,28 @@
   },
   "status": "enabled",
   "pages": {
-    "cover": [],
+    "cover": [
+      {
+        "id": "open-invitation",
+        "action": "open-invitation",
+        "label": "開啟喜帖",
+        "x": 25,
+        "y": 76,
+        "width": 50,
+        "height": 6,
+        "appearance": "control"
+      },
+      {
+        "id": "music-control",
+        "action": "toggle-music",
+        "label": "播放音樂",
+        "x": 35,
+        "y": 84,
+        "width": 30,
+        "height": 5.5,
+        "appearance": "control"
+      }
+    ],
     "information": [],
     "venue": [
       {
@@ -55,22 +76,12 @@
     "gallery": [],
     "ending": [
       {
-        "id": "music-control",
-        "action": "toggle-music",
-        "label": "播放音樂",
-        "x": 24,
-        "y": 82,
-        "width": 24,
-        "height": 5.5,
-        "appearance": "control"
-      },
-      {
         "id": "share-invitation",
         "action": "share",
         "label": "分享喜帖",
-        "x": 52,
+        "x": 35,
         "y": 82,
-        "width": 24,
+        "width": 30,
         "height": 5.5,
         "appearance": "control"
       }

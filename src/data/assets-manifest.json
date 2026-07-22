@@ -53,14 +53,14 @@
     {
       "id": "page5-gallery",
       "role": "gallery",
-      "path": "assets/images/page5-gallery.jpg",
-      "width": 1086,
-      "height": 1448,
-      "aspectRatio": "1086:1448",
+      "path": "assets/images/page5-gallery.png",
+      "width": 941,
+      "height": 1672,
+      "aspectRatio": "941:1672",
       "loading": "lazy",
       "fetchPriority": "auto",
-      "bytes": 996353,
-      "sha256": "05eaacdcabbfbf8d7b779154b300e806e9bc7a86604f85b6cf768d20625cc5ed"
+      "bytes": 3133613,
+      "sha256": "1ddf8818f22e3949abd878342a117543f91775cc8296a71e056e2774b6a5f932"
     },
     {
       "id": "page6-ending",

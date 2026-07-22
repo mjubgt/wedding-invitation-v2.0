@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Wedding v2.0",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "metadataVersion": "1.0.0",
-  "currentStage": "Canonical Sharing and Music Update",
+  "currentStage": "Mobile RSVP and iPad Layout Fixes",
   "status": "complete",
   "updatedAt": "2026-07-22",
   "completed": [
@@ -32,6 +32,7 @@
     "v0.5.0 Release",
     "Invitation Entry Controls",
     "Canonical Sharing and Music Update",
+    "Mobile RSVP and iPad Layout Fixes",
     "Metadata v1.0"
   ],
   "next": null,

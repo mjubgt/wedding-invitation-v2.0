@@ -41,14 +41,14 @@
     {
       "id": "page4-rsvp",
       "role": "rsvp",
-      "path": "assets/images/page4-rsvp.jpg",
-      "width": 864,
-      "height": 1536,
-      "aspectRatio": "864:1536",
+      "path": "assets/images/page4-rsvp.png",
+      "width": 941,
+      "height": 1672,
+      "aspectRatio": "941:1672",
       "loading": "lazy",
       "fetchPriority": "auto",
-      "bytes": 355171,
-      "sha256": "d13934fb7308cbfa0d8424437f482337c05321f821a84f9fb6ee54266a7a0774"
+      "bytes": 2106919,
+      "sha256": "625785a9a8167a35626f81f85ce3156265bc72ef9dd1a7fc0ab7748245c29775"
     },
     {
       "id": "page5-gallery",

@@ -41,26 +41,26 @@
     {
       "id": "page4-rsvp",
       "role": "rsvp",
-      "path": "assets/images/page4-rsvp.png",
+      "path": "assets/images/page4-rsvp.jpg",
       "width": 941,
       "height": 1672,
       "aspectRatio": "941:1672",
       "loading": "lazy",
       "fetchPriority": "auto",
-      "bytes": 2106919,
-      "sha256": "625785a9a8167a35626f81f85ce3156265bc72ef9dd1a7fc0ab7748245c29775"
+      "bytes": 333472,
+      "sha256": "c2d870ab8c59233c7f6b3d1c963b12eb5c1d941c34e9ed079f7a5abe36736389"
     },
     {
       "id": "page5-gallery",
       "role": "gallery",
-      "path": "assets/images/page5-gallery.png",
+      "path": "assets/images/page5-gallery.jpg",
       "width": 941,
       "height": 1672,
       "aspectRatio": "941:1672",
       "loading": "lazy",
       "fetchPriority": "auto",
-      "bytes": 3133613,
-      "sha256": "1ddf8818f22e3949abd878342a117543f91775cc8296a71e056e2774b6a5f932"
+      "bytes": 605823,
+      "sha256": "c30439707ec4f8d25a4c7c1601258ac94c81b69cb71e3661bdf6767b0f9101d3"
     },
     {
       "id": "page6-ending",

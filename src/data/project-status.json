@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Wedding v2.0",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "metadataVersion": "1.0.0",
-  "currentStage": "RSVP Artwork and Deadline Update",
+  "currentStage": "Mobile Image Cache Compatibility",
   "status": "complete",
   "updatedAt": "2026-07-22",
   "completed": [
@@ -34,6 +34,7 @@
     "Canonical Sharing and Music Update",
     "Mobile RSVP and iPad Layout Fixes",
     "RSVP Artwork and Deadline Update",
+    "Mobile Image Cache Compatibility",
     "Metadata v1.0"
   ],
   "next": null,
